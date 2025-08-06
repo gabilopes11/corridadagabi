@@ -1,0 +1,85 @@
+const player = document.getElementById("player");
+const obstacle = document.getElementById("obstacle");
+const message = document.getElementById("message");
+const scoreDisplay = document.getElementById("score");
+
+const mensagens = [
+  "🖥️ Aprendi a criar sites com HTML e CSS!",
+  "🔁 Desenvolvi lógica no Scratch!",
+  "💡 Programei interações com JavaScript!",
+  "📊 Compreendi algoritmo e fluxograma!",
+  "🛠️ Montei um PC digitalmente!",
+  "📋 Trabalhei com Metodologias Ágeis!",
+  "⚙️ Explorei os Sistemas Operacionais!"
+];
+/* Estilo base */o
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #ffe0f0;
+  overflow: hidden;
+}
+
+/* Container do jogo */
+.game-container {
+  position: relative;
+  width: 100vw;
+  height: 300px;
+  background: linear-gradient(to top, #f8bbd0, #ffe0f0);
+  border-bottom: 5px solid #f06292;
+  overflow: hidden;
+}
+
+/* Personagem */
+.player {
+  position: absolute;
+  bottom: 0;
+  left: 50px;
+  font-size: 48px;
+  transition: bottom 0.1s;
+}
+
+/* Obstáculo */
+.obstacle {
+  position: absolute;
+  bottom: 0;
+  font-size: 48px;
+}
+
+/* Caixa de mensagem */
+.message {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #fff0f8;
+  border: 2px solid #f48fb1;
+  padding: 10px 20px;
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 16px;
+  color: #880e4f;
+  display: none;
+  z-index: 1;
+  text-align: center;
+}
+
+/* Pontuação */
+.score {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 16px;
+  font-weight: bold;
+  background-color: #fff0f8;
+  color: #ad1457;
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: 2px solid #f48fb1;
+  z-index: 1;
+}
